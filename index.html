@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js</title>
+    <link rel="stylesheet"href="index.css">
+</head>
+<body>
+    <div id="card">
+    <div id="clock">00:00:00</div>
+    <div id="message"></div>
+    <audio id="tickSound" src="mixkit-tick-tock-clock-close-up-1059.wav 14-38-10-914.wav" preload="auto"></audio>
+    </div>
+</body>
+<script src="index.js"></script>
+<script>
+   const tick = document.getElementById("tickSound");
+  
+    setInterval(() => {
+      tick.currentTime = 0;
+      tick.play();
+    }, 1000); // plays every second
+    </script>
+  
+</html>

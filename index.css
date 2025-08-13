@@ -1,0 +1,59 @@
+/* Add a gradient background */
+body {
+    background: linear-gradient(135deg, #8bafb3, #fad0c4);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Style the card */
+#card {
+    background: white;
+    border-radius: 150px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    text-align: center;
+    animation: fadeIn 2s ease-in-out;
+    height: 200px;
+    width: 200px;
+}
+
+/* Clock styling */
+#clock {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    animation: pulse 1s infinite;
+    padding-top: 60px;
+}
+
+/* Message styling */
+#message {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+/* Fade-in animation for the card */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Pulse animation for the clock */
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
